@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Good Times Farm - Sustainable agribusiness and circular agriculture enterprise in Kaloleni, Kenya. Integrated livestock farming, crop production, and organic waste management.">
+    <meta name="keywords" content="sustainable agriculture, circular economy, organic waste management, goat farming, poultry farming, Kenya agriculture">
+    <meta name="author" content="Good Times Farm">
+    <title>Good Times Farm - Sustainable Agribusiness & Circular Agriculture</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-green: #2d7a4d;
+            --light-green: #4caf50;
+            --dark-green: #1b4d2e;
+            --earth-brown: #8b6f47;
+            --light-brown: #d4a574;
+            --cream: #f5f3f0;
+            --dark-text: #1a1a1a;
+            --light-text: #555555;
+            --white: #ffffff;
+            --accent-green: #66bb6a;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --shadow-light: 0 4px 15px rgba(45, 122, 77, 0.1);
+            --shadow-medium: 0 8px 30px rgba(45, 122, 77, 0.15);
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--dark-text);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            color: var(--dark-green);
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: var(--light-text);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 0.875rem 2rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--primary-green);
+            border: 2px solid var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-green);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-light);
+            animation: slideDown 0.5s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-left: 2rem;
+            padding-right: 2rem;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--primary-green);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-green), var(--light-green));
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-green);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark-green);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+.hero {
+    background-image: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url('./Images/bull.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--white);
+    padding-top: 8rem;
+    padding-bottom: 6rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+        }
+
+        section.light-bg {
+            background-color: var(--cream);
+        }
+
+        /* About Section */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            text-align: left;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            height: 400px;
+            background: linear-gradient(135deg, var(--light-green), var(--primary-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+        }
+
+        /* Enterprises Grid */
+        .enterprises-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .enterprise-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition);
+            border-top: 4px solid var(--primary-green);
+            text-align: center;
+        }
+
+        .enterprise-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .enterprise-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .enterprise-card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-green);
+        }
+
+        /* Waste Management Section */
+        .waste-management {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .waste-image {
+            position: relative;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+            height: 400px;
+            background: linear-gradient(135deg, var(--earth-brown), var(--light-brown));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4rem;
+        }
+
+        .waste-content h2 {
+            text-align: left;
+        }
+
+        .waste-features {
+            list-style: none;
+            padding: 1.5rem 0;
+        }
+
+        .waste-features li {
+            padding: 0.75rem 0;
+            color: var(--light-text);
+            font-weight: 500;
+        }
+
+        .waste-features li:before {
+            content: '✓ ';
+            color: var(--primary-green);
+            font-weight: 700;
+            margin-right: 0.75rem;
+        }
+
+        /* Impact Section */
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .impact-card {
+            text-align: center;
+            padding: 2.5rem;
+            background: var(--white);
+            border-radius: 1rem;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition);
+        }
+
+        .impact-card:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .impact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .impact-title {
+            color: var(--primary-green);
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        /* Vision & Mission */
+        .vision-mission {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .vm-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-light);
+            border-left: 5px solid var(--primary-green);
+        }
+
+        .vm-card h3 {
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .vm-card p {
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 1rem;
+            overflow: hidden;
+            height: 300px;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .gallery-item {
+            background: linear-gradient(135deg, var(--light-green), var(--primary-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(45, 122, 77, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-text {
+            color: white;
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        /* Contact Section */
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            font-size: 1.8rem;
+            color: var(--primary-green);
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+
+        .contact-item h4 {
+            color: var(--dark-text);
+            margin-bottom: 0.25rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+        }
+
+        .contact-item p {
+            margin: 0;
+        }
+
+        /* Form */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--dark-text);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.875rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 0.5rem;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(45, 122, 77, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* Map */
+        .map-container {
+            margin-top: 3rem;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-light);
+            height: 400px;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--light-green), var(--primary-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-green);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-green);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-green);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-green);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background-color: var(--white);
+                flex-direction: column;
+                gap: 0;
+                padding: 1rem 0;
+                box-shadow: var(--shadow-light);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 1rem 2rem;
+                border-bottom: 1px solid #f0f0f0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .about,
+            .waste-management,
+            .vision-mission,
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image,
+            .waste-image {
+                height: 300px;
+            }
+
+            .btn-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInScale {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .enterprise-card {
+            animation: fadeInScale 0.5s ease-out;
+        }
+
+        .enterprise-card:nth-child(1) { animation-delay: 0.1s; }
+        .enterprise-card:nth-child(2) { animation-delay: 0.2s; }
+        .enterprise-card:nth-child(3) { animation-delay: 0.3s; }
+        .enterprise-card:nth-child(4) { animation-delay: 0.4s; }
+        .enterprise-card:nth-child(5) { animation-delay: 0.5s; }
+        .enterprise-card:nth-child(6) { animation-delay: 0.6s; }
+
+        /* Scroll animations */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .scroll-animate.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <div class="logo-icon">🌱</div>
+                <span>Good Times Farm</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#enterprises">Enterprises</a></li>
+                <li><a href="#waste">Waste Management</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Sustainable Farming Through Circular Agriculture</h1>
+            <p class="hero-subtitle">At Good Times Farm, we integrate livestock farming, crop production, and organic waste utilization to create a productive, environmentally responsible, and profitable farming system.</p>
+            <div class="btn-group">
+                <a href="#enterprises" class="btn btn-primary">Explore Our Farm</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="light-bg" id="about">
+        <div class="container">
+            <div class="about scroll-animate">
+                <div class="about-content">
+                    <h2>About Good Times Farm</h2>
+                    <p>Good Times Farm is a sustainable agricultural enterprise located in Kaloleni, Kilifi County, Kenya. Our farm combines goat farming, poultry production, crop cultivation, seedling propagation, and organic waste management to create a circular agricultural system where resources are fully utilized and waste is transformed into value.</p>
+                    <p>By converting livestock manure, poultry litter, and crop residues into organic compost, we improve soil fertility, enhance productivity, and contribute to climate-smart agriculture. Our integrated approach ensures that every enterprise supports the others, creating a self-sustaining and profitable farming operation.</p>
+                    <p>We are committed to demonstrating how sustainable practices can be both economically viable and environmentally responsible, serving as a model farm for our community and agricultural partners.</p>
+                </div>
+                <div class="about-image">
+                    🌱
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Enterprises Section -->
+    <section id="enterprises">
+        <div class="container">
+            <h2 class="scroll-animate">Our Core Enterprises</h2>
+            <div class="enterprises-grid">
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">🐐</div>
+                    <h3>Goat Farming</h3>
+                    <p>Healthy and productive goat breeds raised using sustainable management practices. Our goats provide valuable manure for compost production and support our circular economy.</p>
+                </div>
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">🐔</div>
+                    <h3>Poultry Farming</h3>
+                    <p>Production of quality indigenous and improved poultry breeds for meat and egg production. Poultry litter is a key resource in our composting operations.</p>
+                </div>
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">🌾</div>
+                    <h3>Crop Production</h3>
+                    <p>Cultivation of food and cash crops using environmentally responsible farming methods. Our crops benefit from compost produced on-farm, creating a closed-loop system.</p>
+                </div>
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">🌱</div>
+                    <h3>Seedling Propagation</h3>
+                    <p>Production and supply of quality fruit tree seedlings and planting materials. We provide expert guidance on species selection and planting techniques.</p>
+                </div>
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">♻️</div>
+                    <h3>Organic Waste Management</h3>
+                    <p>Systematic collection and processing of farm-generated organic materials. Our waste management approach transforms potential waste into valuable agricultural resources.</p>
+                </div>
+                <div class="enterprise-card scroll-animate">
+                    <div class="enterprise-icon">🌿</div>
+                    <h3>Compost Production</h3>
+                    <p>Production of nutrient-rich organic compost for soil health improvement and sustainable farming. Our compost supports increased productivity across our enterprises.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organic Waste Management Section -->
+    <section class="light-bg" id="waste">
+        <div class="container">
+            <div class="waste-management scroll-animate">
+                <div class="waste-image">
+                    ♻️
+                </div>
+                <div class="waste-content">
+                    <h2>Organic Waste Management</h2>
+                    <p>At Good Times Farm, organic waste is not discarded. Goat manure, poultry litter, crop residues, and biodegradable farm materials are collected and processed through composting systems to produce organic soil amendments.</p>
+                    <p><strong>Our Waste Conversion Approach:</strong></p>
+                    <ul class="waste-features">
+                        <li>Systematic collection of organic waste from all farm operations</li>
+                        <li>Aerobic composting using controlled decomposition processes</li>
+                        <li>Quality assurance and nutrient content monitoring</li>
+                        <li>Production of premium compost and organic soil amendments</li>
+                        <li>Application to farm crops for improved soil fertility</li>
+                    </ul>
+                    <p style="margin-top: 2rem;"><strong>This circular approach:</strong></p>
+                    <ul class="waste-features">
+                        <li>Reduces farm waste significantly</li>
+                        <li>Improves soil health and structure</li>
+                        <li>Increases crop productivity naturally</li>
+                        <li>Supports climate-smart agriculture initiatives</li>
+                        <li>Promotes environmental sustainability</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact">
+        <div class="container">
+            <h2 class="scroll-animate">Our Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">🌱</div>
+                    <div class="impact-title">Sustainable Farming Practices</div>
+                    <p>Demonstrating viable alternatives to conventional agriculture that protect ecosystems while maintaining profitability.</p>
+                </div>
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">🌍</div>
+                    <div class="impact-title">Improved Soil Health</div>
+                    <p>Enhancing soil fertility and structure through organic matter addition and reduced chemical dependency.</p>
+                </div>
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">♻️</div>
+                    <div class="impact-title">Organic Resource Utilization</div>
+                    <p>Converting all farm-generated waste into valuable agricultural inputs, achieving zero-waste targets.</p>
+                </div>
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">🌾</div>
+                    <div class="impact-title">Climate-Smart Agriculture</div>
+                    <p>Implementing practices that reduce carbon footprint while adapting to climate variability.</p>
+                </div>
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">🍽️</div>
+                    <div class="impact-title">Food Security Enhancement</div>
+                    <p>Improving local food production capacity and nutritional outcomes for our community.</p>
+                </div>
+                <div class="impact-card scroll-animate">
+                    <div class="impact-icon">👥</div>
+                    <div class="impact-title">Community Knowledge Sharing</div>
+                    <p>Training farmers and stakeholders in sustainable practices, multiplying positive agricultural impacts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section class="light-bg" id="vision">
+        <div class="container">
+            <h2 class="scroll-animate">Vision & Mission</h2>
+            <div class="vision-mission">
+                <div class="vm-card scroll-animate">
+                    <h3>Our Vision</h3>
+                    <p>To become a leading model farm demonstrating sustainable agriculture and circular organic waste management in Kenya, inspiring agricultural communities to adopt environmentally responsible practices that enhance productivity, profitability, and ecological health.</p>
+                </div>
+                <div class="vm-card scroll-animate">
+                    <h3>Our Mission</h3>
+                    <p>To produce high-quality agricultural products while utilizing farm-generated resources efficiently to improve productivity, profitability, and environmental sustainability. We are committed to soil health improvement, climate-smart agriculture, and creating pathways for other farmers to adopt circular economy practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="scroll-animate">Farm Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Goat Farming Operations</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Poultry Production</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Crop Cultivation</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Composting Operations</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Seedling Nursery</div>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-animate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">Sustainable Practices</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="light-bg" id="contact">
+        <div class="container">
+            <h2 class="scroll-animate">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info scroll-animate">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Kaloleni, Kilifi County, Kenya</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+254 799 328 159</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>fidelmwaro@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <h4>Website</h4>
+                            <p>goodtimesfarm.netlify.app</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form scroll-animate" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📍</div>
+                        <div>Kaloleni, Kilifi County, Kenya</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Good Times Farm</h4>
+                    <p>Sustainable agriculture through circular organic waste management. Building a better future for farming in Kenya.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/17eX14Qipe/" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/fidelmeir" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/MrEff796" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com/@fidelmwaro9050" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/254799328159" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#enterprises">Our Enterprises</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Enterprises</h4>
+                    <ul>
+                        <li><a href="#enterprises">Goat Farming</a></li>
+                        <li><a href="#enterprises">Poultry Production</a></li>
+                        <li><a href="#enterprises">Crop Cultivation</a></li>
+                        <li><a href="#enterprises">Compost Production</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📞 +254 799 328 159</li>
+                        <li>✉️ fidelmwaro@gmail.com</li>
+                        <li>📍 Kaloleni, Kilifi County</li>
+                        <li>🌐 goodtimesfarm.netlify.app</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Good Times Farm. All rights reserved. | Sustainable Agriculture | Circular Economy | Organic Resource Management</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-animate').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+
+            // Simple form validation
+            if (name && email && subject && message) {
+                // In a real application, this would send to a backend
+                alert('Thank you for your message! We will get back to you soon.');
+                this.reset();
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
